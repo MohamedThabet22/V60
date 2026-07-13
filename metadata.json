@@ -1,0 +1,6 @@
+{
+  "name": "V60 Specialty Coffee Showcase",
+  "description": "An elegant, interactive full-screen presentation and gallery showcase for V60 Specialty Coffee & Echo Kids. Featuring smooth transitions, high-end design, and immersive slides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Aref+Ruqaa:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-ruqaa: "Aref Ruqaa", serif;
+  
+  --color-gold: #D4AF37;
+  --color-gold-accent: #D4AF37;
+  --color-primary-container: #271310;
+  --color-surface-cream: #FDF9F4;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #000000;
+  color: #1c1c19;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Custom fade-in and slide keyframes */
+.gold-text {
+  color: #D4AF37;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.gold-shadow {
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Custom scrollbars or sliders if needed */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}
+
